@@ -20,9 +20,9 @@ public class Main {
             order.order(pur, prd);
             System.out.println("구매를 계속 진행하시겠습니까? 구매를 진행하신다면 y, 아니라면 n을 눌러주세요");
             orderCheck = scanner.next();
-            prd.changePrice(prd);
+//            prd.changePrice(prd);
+            prd.changePrice();
         }
-
         System.out.print("주문 종료");
     }
 }
