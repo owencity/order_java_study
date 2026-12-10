@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기본 자료구조 명칭표</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5fa;color:#17213b;font:17px/1.65 "Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+main{max-width:900px;margin:auto;padding:28px 24px 40px}header{background:linear-gradient(120deg,#141e43,#363775);color:white;padding:32px;border-radius:18px}h1,h2,p{margin:0}h1{font-size:clamp(32px,5vw,48px);line-height:1.2;letter-spacing:-.055em}header p{color:#d5f1ec;margin-top:8px}
+section{background:white;border:1px solid #dbe2ed;border-radius:16px;margin-top:16px;padding:22px 26px}h2{font-size:22px;line-height:1.35;letter-spacing:-.035em}dl{margin:12px 0 0}dl div{display:grid;grid-template-columns:125px 1fr;gap:12px;padding:9px 0;border-top:1px solid #e2e7ed}dt{font-weight:720;color:#12675f}dd{margin:0}a{color:#364489;text-underline-offset:3px}.source{font-size:14px;color:#506079;margin-top:12px}.note{background:#edf8f6;border-color:#b7dcd6}.note p{margin-top:8px}strong{font-weight:730}
+@media(max-width:550px){main{padding:14px 12px 25px}header,section{padding:18px}dl div{grid-template-columns:1fr;gap:0}}@media print{main{padding:0}section{break-inside:avoid}}
+</style></head>
+<body><main>
+<header><h1>기본 자료구조 명칭표</h1><p>언어에 공통인 자료구조 입문 주제 · 첫 항목은 고정 길이 배열과 동적 배열</p></header>
+<section><h2>저장 구조와 표현</h2><dl>
+<div><dt>배열</dt><dd>고정 길이 배열(Fixed-size Array), 동적 배열(Dynamic Array)</dd></div>
+<div><dt>연결 리스트</dt><dd>단일 연결 리스트(Singly Linked List), 이중 연결 리스트(Doubly Linked List), 원형 연결 리스트(Circular Linked List)</dd></div>
+<div><dt>해시</dt><dd>해시 테이블(Hash Table)</dd></div>
+<div><dt>트리</dt><dd>트리(Tree), 이진 트리(Binary Tree), 이진 탐색 트리(Binary Search Tree, BST), 균형 이진 탐색 트리(예: AVL 트리, 레드–블랙 트리)</dd></div>
+<div><dt>힙</dt><dd>이진 힙(Binary Heap) · 최소 힙(Min-Heap), 최대 힙(Max-Heap)</dd></div>
+<div><dt>그래프</dt><dd>그래프(Graph) · 대표 표현은 인접 리스트(Adjacency List)와 인접 행렬(Adjacency Matrix)</dd></div>
+</dl><p class="source">대조한 교재와 강의 목차 · <a href="https://opendatastructures.org/ods-cpp/">Open Data Structures</a> · <a href="https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/">MIT 6.006</a></p></section>
+<section><h2>연산의 규칙을 가리키는 이름</h2><p>입문 교재에서 함께 배우는 추상 자료형(ADT)이에요.</p><dl>
+<div><dt>순서와 양 끝</dt><dd>리스트(List), 스택(Stack), 큐(Queue), 덱(Deque)</dd></div>
+<div><dt>우선순위</dt><dd>우선순위 큐(Priority Queue)</dd></div>
+<div><dt>키와 값</dt><dd>집합(Set), 맵(Map, 사전 Dictionary)</dd></div>
+</dl><p class="source">예를 들어 스택은 마지막에 넣은 값을 먼저 꺼내기로 한 규칙이에요. 배열로도 연결 리스트로도 구현할 수 있어요. <a href="https://opendatastructures.org/ods-cpp/1_2_Interfaces.html">교재의 추상 자료형 설명</a></p></section>
+<section class="note"><h2>동적 배열은 꼭 두 배씩 커질까?</h2><p>고정 길이 배열은 생성한 뒤 칸 수가 그대로예요. 동적 배열은 빈칸이 없는 상태에서 하나 더 넣을 때 저장 용량을 늘려요. <strong>2배는 흔한 확장 정책</strong>이고, 1.5배 같은 다른 비율도 가능해요.</p><p class="source"><a href="https://ece.uwaterloo.ca/~dwharder/aads/Algorithms/Array_resizing/">워털루대 강의 · 용량 증가 비율 비교</a></p></section>
+<section id="practice"><details><summary><strong>합격자들은 어떻게 공부했고, 나는 어디부터 구현할까?</strong></summary>
+<dl>
+<div><dt>네이버 백엔드<br>2025년 신입 공채</dt><dd>합격자는 정보올림피아드 경험이 있었고, 코딩 감각을 되찾기 위해 Blind 75와 프로그래머스 문제를 풀었다고 적었어요. CS는 책과 영상으로 혼자 공부했어요. <a href="https://skykhs3.github.io/posts/team-naver-recruitment-review/">당사자의 회고</a></dd></div>
+<div><dt>채널톡 백엔드<br>2023년 이직</dt><dd>제이온은 학생 때 알고리즘 문제를 풀다가 막히면 잠시 넘기거나 다른 풀이에서 힌트를 조금씩 얻었다고 적었어요. 별도의 DB 노트에서는 수강신청 마지막 한 자리에 두 사람이 동시에 신청하는 예로 잠금을 설명했어요. 이 기록들은 입사하기 전 여러 해에 걸친 학습 경험이에요. <a href="https://steady-coding.tistory.com/260">문제 풀이 회고</a> · <a href="https://steady-coding.tistory.com/552">DB 학습 노트</a> · <a href="https://steady-coding.tistory.com/646">입사 회고</a></dd></div>
+<div><dt>대학 수업의 예</dt><dd>UC 버클리 CS 61B의 2024년 봄 과제에는 양쪽 끝에서 넣고 빼는 덱을 연결 리스트로 만들고, 다음 과제에서 배열로 다시 만드는 과정이 있어요. 같은 동작을 두 방식으로 구현해 비교할 수 있어요. <a href="https://sp24.datastructur.es/projects/">CS 61B 과제 목록</a></dd></div>
+</dl><p><strong>지금의 첫 실습</strong> 네 칸짜리 정수 배열에 주문 41, 12, 7이 있어요. 주문 12를 지운 뒤에도 남은 주문을 원래 순서로 읽을 수 있게 만드는 일 하나만 해보세요. 갤탭에 삭제 전후를 그리고, IntelliJ로 구현한 뒤 예상한 순서와 개수가 실제로 나오는지 확인하세요.</p></details></section>
+</main></body></html>
